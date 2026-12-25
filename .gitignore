@@ -1,0 +1,8 @@
+.astra-env/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite3-*
+corolla_*.csv
+.ruff_cache/
